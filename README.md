@@ -50,18 +50,31 @@ I'm a Computer Science student interested in building software at the intersecti
 
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)
 
-### Development Tools
+### Development
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)
 
+### Other Tools
+
+![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge\&logo=latex\&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge\&logo=canva\&logoColor=white)
+![FL Studio](https://img.shields.io/badge/FL%20Studio-F77737?style=for-the-badge\&logo=flstudio\&logoColor=white)
+![Audacity](https://img.shields.io/badge/Audacity-0000CC?style=for-the-badge\&logo=audacity\&logoColor=white)
+
+---
+
+## 📊 GitHub Stats
+
+![Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=dark)
+
 ---
 
 ## 📫 Connect With Me
 
-[![Email](https://img.shields.io/badge/Email-red?style=for-the-badge\&logo=gmail)](mailto:aviksingharoy.m5@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge\&logo=linkedin)](https://www.linkedin.com/in/avik-singha-roy)
+[![Email](https://img.shields.io/badge/Email-aviksingharoy.m5%40gmail.com-red?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:aviksingharoy.m5@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Avik%20Singha%20Roy-blue?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/avik-singha-roy)
 
 ---
 
